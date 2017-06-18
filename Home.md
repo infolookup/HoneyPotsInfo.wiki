@@ -1,1 +1,1 @@
-Welcome to the HoneyPotsInfo wiki!
+I recently started researching Opensource Threat Intel platforms, and information sharing frameworks and as I result I decided to begin by deploying a few honeypots so that I can get a better understanding of the overall process. This project page is more of a virtual notebook of sources so I can store any useful links, or configuration that I found to be helpful along the way. 
